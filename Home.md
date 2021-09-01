@@ -1,6 +1,5 @@
 # Welcome to the avengers-curso wiki!
-
-Hola mundo
+[Informacion](Contact)Hola mundo
 
 ### Para mas información
 [Escribame aqui](Contact)
